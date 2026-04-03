@@ -1,7 +1,15 @@
 <script setup>
 import HelloWorld from './components/HelloWorld.vue'
+
 </script>
 
 <template>
-  <HelloWorld />
+  <v-app>
+    <HelloWorld />
+    <router-view />
+  </v-app>
 </template>
+
+<style>
+
+</style>
